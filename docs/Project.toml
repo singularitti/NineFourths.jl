@@ -8,4 +8,4 @@ NineFourths = {path = ".."}
 
 [compat]
 Documenter = "1"
-Nemo = "0.57.2"
+Nemo = "0.57.2, 0.58"
